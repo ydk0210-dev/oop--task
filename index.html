@@ -104,6 +104,53 @@
     footer a {
         color: #c4d3df;
     }
+
+/* Project search and filter controls */
+
+.project-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 0 10px;
+}
+
+.project-controls input,
+.project-controls select,
+.project-controls button {
+    padding: 10px 14px;
+    font-family: inherit;
+    font-size: 14px;
+    border: 1px solid #e1e5e9;
+    border-radius: 6px;
+}
+
+.project-controls input {
+    flex: 1;
+    min-width: 180px;
+    background: white;
+}
+
+.project-controls select {
+    background: white;
+    color: #283440;
+    max-width: 100%;
+}
+
+.project-controls button {
+    background: #192b3c;
+    color: white;
+    cursor: pointer;
+}
+
+.project-controls button:hover {
+    background: #36536b;
+}
+
+#result-count {
+    margin: 8px 0;
+}
+
+   
 </style>
 </head>
 
@@ -170,81 +217,36 @@
     </div>
 </section>
 
+
 <section id="projects">
     <h2>03. Academic Projects</h2>
 
-    <div class="card">
-        <span class="date">Database Systems · 2026</span>
-        <h3>TPC-H Query Plan Analysis</h3>
-        <p>
-            Analyzed SQL query execution plans using
-            PostgreSQL EXPLAIN and EXPLAIN ANALYZE.
-            Studied join algorithms, scan methods,
-            parallel execution and differences between
-            estimated and actual row counts.
-        </p>
-        <span class="tag">PostgreSQL</span>
-        <span class="tag">SQL</span>
-        <span class="tag">Query Optimization</span>
+    <div class="project-controls">
+
+        <input
+            type="search"
+            id="project-search"
+            placeholder="Search projects..."
+            aria-label="Search projects"
+        >
+
+        <select
+            id="category-filter"
+            aria-label="Filter by category"
+        ></select>
+
+        <button id="reset-button" type="button">
+            Reset
+        </button>
+
     </div>
 
-    <div class="card">
-        <span class="date">Operating Systems · 2026</span>
-        <h3>PintOS - Alarm Clock</h3>
-        <p>
-            Implemented a thread sleeping and waking
-            mechanism to eliminate busy waiting.
-            Studied thread scheduling, timer interrupts
-            and operating system resource management.
-        </p>
-        <span class="tag">C</span>
-        <span class="tag">Linux</span>
-        <span class="tag">Thread Scheduling</span>
-    </div>
+    <p id="result-count" class="date"></p>
 
-    <div class="card">
-        <span class="date">Operating Systems · 2026</span>
-        <h3>PintOS - Argument Passing</h3>
-        <p>
-            Implemented command-line argument passing
-            by parsing input strings and constructing
-            the initial user stack.
-            Studied memory layout, stack alignment and
-            program execution.
-        </p>
-        <span class="tag">C</span>
-        <span class="tag">Memory Management</span>
-        <span class="tag">User Stack</span>
-    </div>
+    <div id="project-list"></div>
 
-    <div class="card">
-        <span class="date">Algorithms · 2026</span>
-        <h3>Algorithm Design and Analysis</h3>
-        <p>
-            Studied algorithm design techniques,
-            including divide and conquer, dynamic
-            programming, sorting and time complexity
-            analysis.
-        </p>
-        <span class="tag">Algorithms</span>
-        <span class="tag">Dynamic Programming</span>
-        <span class="tag">Complexity Analysis</span>
-    </div>
-
-    <div class="card">
-        <span class="date">Object-Oriented Programming · 2026</span>
-        <h3>Personal Portfolio Website</h3>
-        <p>
-            Created and published a personal portfolio
-            website using HTML, CSS and GitHub Pages
-            to document my academic experience and
-            learning progress.
-        </p>
-        <span class="tag">HTML</span>
-        <span class="tag">CSS</span>
-        <span class="tag">GitHub Pages</span>
-    </div>
 </section>
+
 
 <section id="skills">
     <h2>04. Technical Skills</h2>
@@ -300,5 +302,10 @@
     </a>
 </footer>
 
+
+<script src="portfolio.js"></script>
+<script src="main.js"></script>
+
+   
 </body>
 </html>
