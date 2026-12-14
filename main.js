@@ -3,6 +3,8 @@
 
 const manager = new ProjectManager();
 
+window.manager = manager;
+window.Project = Project;
 
 /* 2. 기존 프로젝트를 객체로 생성하고 등록 */
 
