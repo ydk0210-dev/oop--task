@@ -1,0 +1,304 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f4f6f8;
+        color: #283440;
+        line-height: 1.8;
+    }
+
+    header {
+        background: #192b3c;
+        color: white;
+        padding: 80px 25px;
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 42px;
+        margin: 12px 0;
+    }
+
+    header p {
+        color: #c4d3df;
+        margin: 5px;
+    }
+
+    nav {
+        background: white;
+        text-align: center;
+        padding: 16px;
+        border-bottom: 1px solid #ddd;
+    }
+
+    nav a {
+        color: #192b3c;
+        text-decoration: none;
+        margin: 12px;
+        display: inline-block;
+        font-size: 14px;
+    }
+
+    main {
+        max-width: 900px;
+        margin: auto;
+        padding: 30px 20px;
+    }
+
+    section {
+        margin-bottom: 50px;
+    }
+
+    h2 {
+        border-bottom: 2px solid #192b3c;
+        padding-bottom: 10px;
+    }
+
+    h3 {
+        margin-top: 0;
+        margin-bottom: 8px;
+    }
+
+    .card {
+        background: white;
+        padding: 24px;
+        margin: 16px 0;
+        border-radius: 10px;
+        border: 1px solid #e1e5e9;
+    }
+
+    .tag {
+        display: inline-block;
+        background: #e4ebf1;
+        color: #36536b;
+        padding: 5px 13px;
+        border-radius: 20px;
+        font-size: 13px;
+        margin: 4px;
+    }
+
+    .date {
+        color: #718096;
+        font-size: 14px;
+    }
+
+    footer {
+        background: #192b3c;
+        color: white;
+        text-align: center;
+        padding: 25px;
+    }
+
+    footer a {
+        color: #c4d3df;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <p>PERSONAL PORTFOLIO · 2026</p>
+    <h1>Language & Technology</h1>
+    <p>Spanish Interpretation & Translation</p>
+    <p>Computer Engineering</p>
+    <p>Hankuk University of Foreign Studies</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#certifications">Certifications</a>
+</nav>
+
+<main>
+
+<section id="about">
+    <h2>01. About Me</h2>
+    <p>
+        I am a student at Hankuk University of Foreign
+        Studies, majoring in Spanish Interpretation and
+        Translation and double majoring in Computer
+        Engineering.
+    </p>
+    <p>
+        I am interested in languages, technology, art
+        and cultural heritage. Through my academic
+        studies and international experience, I aim to
+        develop an interdisciplinary perspective.
+    </p>
+</section>
+
+<section id="education">
+    <h2>02. Education & Experience</h2>
+
+    <div class="card">
+        <h3>Hankuk University of Foreign Studies</h3>
+        <p>
+            Major: Spanish Interpretation and Translation
+            <br>
+            Double Major: Computer Engineering
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Universidad Autónoma de Madrid</h3>
+        <span class="date">Spain · Spring 2026</span>
+        <p>
+            Studied abroad as a visiting student in Madrid.
+            Developed Spanish communication skills and
+            gained experience in an international academic
+            and cultural environment.
+        </p>
+        <span class="tag">International Experience</span>
+        <span class="tag">Spanish</span>
+        <span class="tag">Cultural Understanding</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>03. Academic Projects</h2>
+
+    <div class="card">
+        <span class="date">Database Systems · 2026</span>
+        <h3>TPC-H Query Plan Analysis</h3>
+        <p>
+            Analyzed SQL query execution plans using
+            PostgreSQL EXPLAIN and EXPLAIN ANALYZE.
+            Studied join algorithms, scan methods,
+            parallel execution and differences between
+            estimated and actual row counts.
+        </p>
+        <span class="tag">PostgreSQL</span>
+        <span class="tag">SQL</span>
+        <span class="tag">Query Optimization</span>
+    </div>
+
+    <div class="card">
+        <span class="date">Operating Systems · 2026</span>
+        <h3>PintOS - Alarm Clock</h3>
+        <p>
+            Implemented a thread sleeping and waking
+            mechanism to eliminate busy waiting.
+            Studied thread scheduling, timer interrupts
+            and operating system resource management.
+        </p>
+        <span class="tag">C</span>
+        <span class="tag">Linux</span>
+        <span class="tag">Thread Scheduling</span>
+    </div>
+
+    <div class="card">
+        <span class="date">Operating Systems · 2026</span>
+        <h3>PintOS - Argument Passing</h3>
+        <p>
+            Implemented command-line argument passing
+            by parsing input strings and constructing
+            the initial user stack.
+            Studied memory layout, stack alignment and
+            program execution.
+        </p>
+        <span class="tag">C</span>
+        <span class="tag">Memory Management</span>
+        <span class="tag">User Stack</span>
+    </div>
+
+    <div class="card">
+        <span class="date">Algorithms · 2026</span>
+        <h3>Algorithm Design and Analysis</h3>
+        <p>
+            Studied algorithm design techniques,
+            including divide and conquer, dynamic
+            programming, sorting and time complexity
+            analysis.
+        </p>
+        <span class="tag">Algorithms</span>
+        <span class="tag">Dynamic Programming</span>
+        <span class="tag">Complexity Analysis</span>
+    </div>
+
+    <div class="card">
+        <span class="date">Object-Oriented Programming · 2026</span>
+        <h3>Personal Portfolio Website</h3>
+        <p>
+            Created and published a personal portfolio
+            website using HTML, CSS and GitHub Pages
+            to document my academic experience and
+            learning progress.
+        </p>
+        <span class="tag">HTML</span>
+        <span class="tag">CSS</span>
+        <span class="tag">GitHub Pages</span>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>04. Technical Skills</h2>
+
+    <div class="card">
+        <h3>Programming & Database</h3>
+        <span class="tag">C</span>
+        <span class="tag">SQL</span>
+        <span class="tag">PostgreSQL</span>
+        <span class="tag">HTML & CSS</span>
+    </div>
+
+    <div class="card">
+        <h3>Development Environment</h3>
+        <span class="tag">Linux</span>
+        <span class="tag">Docker</span>
+        <span class="tag">GitHub</span>
+    </div>
+</section>
+
+<section id="certifications">
+    <h2>05. Certifications & Languages</h2>
+
+    <div class="card">
+        <h3>Certifications</h3>
+        <p>DIAT - Digital Information Ability Test</p>
+        <p>DELE B2 - Spanish Language Diploma</p>
+    </div>
+
+    <div class="card">
+        <h3>Languages</h3>
+        <p>Korean · Native</p>
+        <p>Spanish</p>
+        <p>English</p>
+    </div>
+</section>
+
+<section id="interests">
+    <h2>06. Interests</h2>
+    <span class="tag">Art Conservation</span>
+    <span class="tag">Cultural Heritage</span>
+    <span class="tag">Languages</span>
+    <span class="tag">Digital Technology</span>
+    <span class="tag">Photography</span>
+</section>
+
+</main>
+
+<footer>
+    <p>2026 Personal Portfolio</p>
+    <a href="https://github.com/ydk0210-dev">
+        My GitHub Profile
+    </a>
+</footer>
+
+</body>
+</html>
