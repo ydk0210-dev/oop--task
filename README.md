@@ -21,9 +21,9 @@
 
 기존 1차 과제의 웹사이트는 수정하지 않고 유지하였으며 과제를 위한 별도 public repository와 page를 만들었다.
 
-- [개선 전 1차과제](https://ydk0210-dev.github.io/?utm_source=chatgpt.com)
-- [개선안](https://github.com/ydk0210-dev/oop--task?utm_source=chatgpt.com)
-- [개선된 페이지](https://ydk0210-dev.github.io/oop--task/?utm_source=chatgpt.com)
+- [개선 전 1차과제](https://ydk0210-dev.github.io)
+- [개선안](https://github.com/ydk0210-dev/oop--task)
+- [개선된 페이지](https://ydk0210-dev.github.io/oop--task)
 
   
 ## 3. 객체의 역할과 책임
